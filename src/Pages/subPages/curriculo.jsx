@@ -9,9 +9,21 @@ import { assetUrl } from '../../utils/paths.js'
 const Charts = lazy(() => import('../../assets/Components/Charts.jsx'))
 
 const Curriculo = () => {
-    const [openAccordion, setOpenAccordion] = useState(null)
+    const [openAccordions, setOpenAccordions] = useState(() => new Set())
     const [shouldLoadCharts, setShouldLoadCharts] = useState(false)
     const chartsContainerRef = useRef(null)
+
+    const toggleAccordion = (index) => {
+        setOpenAccordions((current) => {
+            const next = new Set(current)
+            if (next.has(index)) {
+                next.delete(index)
+            } else {
+                next.add(index)
+            }
+            return next
+        })
+    }
 
     useEffect(() => {
         const chartsContainer = chartsContainerRef.current
@@ -79,8 +91,8 @@ const Curriculo = () => {
                                 <p>Busco uma oportunidade na área de Desenvolvimento Front-end, onde possa unir minha experiência consolidada em design à programação e ao desenvolvimento de interfaces web, contribuindo para a criação de produtos digitais funcionais, responsivos e com excelente experiência para o usuário.</p>
                             </>
                         }
-                        isOpen={openAccordion === 0}
-                        onToggle={() => setOpenAccordion(openAccordion === 0 ? null : 0)}
+                        isOpen={openAccordions.has(0)}
+                        onToggle={() => toggleAccordion(0)}
                     />
 
                     <Accordion
@@ -91,8 +103,8 @@ const Curriculo = () => {
                                 <p>Ensino Médio Técnico em Eletrônica – Colégio S.A.A. – Concluído 12/1997</p>
                             </>
                         }
-                        isOpen={openAccordion === 1}
-                        onToggle={() => setOpenAccordion(openAccordion === 1 ? null : 1)}
+                        isOpen={openAccordions.has(1)}
+                        onToggle={() => toggleAccordion(1)}
                     />
 
                     <Accordion
@@ -103,8 +115,8 @@ const Curriculo = () => {
                                 <p>Espanhol - Básico</p>
                             </>
                         }
-                        isOpen={openAccordion === 2}
-                        onToggle={() => setOpenAccordion(openAccordion === 2 ? null : 2)}
+                        isOpen={openAccordions.has(2)}
+                        onToggle={() => toggleAccordion(2)}
                     />
 
                     <Accordion
@@ -154,8 +166,8 @@ const Curriculo = () => {
                                 <p className="pl-4">Essa experiência proporcionou contato com projetos técnicos e a aplicação de computação gráfica em ambientes de engenharia.</p>
                             </>
                         }
-                        isOpen={openAccordion === 3}
-                        onToggle={() => setOpenAccordion(openAccordion === 3 ? null : 3)}
+                        isOpen={openAccordions.has(3)}
+                        onToggle={() => toggleAccordion(3)}
                     />
 
                     <Accordion
@@ -163,8 +175,8 @@ const Curriculo = () => {
                         description={
                             <p>Experiência em eventos e competições do setor: Big Festival, Campus Party, Game Jam (campeão em 2019) e mentor no Game Jam+.</p>
                         }
-                        isOpen={openAccordion === 4}
-                        onToggle={() => setOpenAccordion(openAccordion === 4 ? null : 4)}
+                        isOpen={openAccordions.has(4)}
+                        onToggle={() => toggleAccordion(4)}
                     />
                 </div>
             </div>
