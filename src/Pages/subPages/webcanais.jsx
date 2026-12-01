@@ -58,7 +58,7 @@ const WebCanais = () => {
                         />
                     </div>
 
-                    <div className="relative mt-6 mb-10 flex items-center justify-center">
+                    <div className="relative mt-6 mb-10 flex flex-col sm:flex-row items-center justify-center gap-8">
                         {canais.map((canal) => (
                             <div
                                 key={canal.id}
