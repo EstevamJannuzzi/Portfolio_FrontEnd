@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import Pictures from "./Pictures";
 import { assetUrl } from "../../utils/paths.js";
+import { scrollToTopSmooth } from "./SmoothScroll.jsx";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -58,7 +59,7 @@ export default function Header() {
   }, [location.pathname]);
 
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    scrollToTopSmooth();
   };
 
   return (

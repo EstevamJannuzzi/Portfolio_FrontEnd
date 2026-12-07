@@ -1,11 +1,12 @@
-import { useState } from 'react'
 import Routes from './Routes/Routes.jsx'
+import SmoothScroll from './assets/Components/SmoothScroll.jsx'
 
 function App() {
 
   return (
     <>
     <div>
+      <SmoothScroll />
       <Routes />
     </div>
   </>

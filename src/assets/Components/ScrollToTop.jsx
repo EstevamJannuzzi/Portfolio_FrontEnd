@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { IoIosArrowDropup } from "react-icons/io";
+import { scrollToTopSmooth } from "./SmoothScroll.jsx";
 
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -13,10 +14,7 @@ const ScrollToTop = () => {
   };
 
   const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth',
-    });
+    scrollToTopSmooth();
   };
 
   useEffect(() => {

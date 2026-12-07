@@ -10,6 +10,7 @@ import Curriculo from './subPages/curriculo.jsx'
 import Contatos from './subPages/contatos.jsx'
 import { assetUrl } from '../utils/paths.js'
 import { sectionRoutes } from '../utils/sectionRoutes.js'
+import { scrollToElementSmooth, scrollToTopSmooth } from '../assets/Components/SmoothScroll.jsx'
 
 const Home = () => {
     const location = useLocation()
@@ -20,13 +21,11 @@ const Home = () => {
         if (!targetId) return
 
         if (targetId === 'home') {
-            window.scrollTo({ top: 0, behavior: 'smooth' })
+            scrollToTopSmooth()
             return
         }
 
-        document.getElementById(targetId)?.scrollIntoView({
-            behavior: 'smooth',
-        })
+        scrollToElementSmooth(document.getElementById(targetId))
     }, [location.pathname, location.hash])
 
     return (
