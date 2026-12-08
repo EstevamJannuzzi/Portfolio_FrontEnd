@@ -1,0 +1,45 @@
+.mask-reveal {
+  clip-path: inset(0);
+}
+
+.mask-reveal-active {
+  animation-duration: 1.2s;
+  animation-fill-mode: both;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mask-reveal-right {
+  animation-name: reveal-mask-right;
+}
+
+.mask-reveal-left {
+  animation-name: reveal-mask-left;
+}
+
+.mask-reveal-bottom {
+  animation-name: reveal-mask-bottom;
+}
+
+.mask-reveal-top {
+  animation-name: reveal-mask-top;
+}
+
+@keyframes reveal-mask-right {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes reveal-mask-left {
+  from { clip-path: inset(0 0 0 100%); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes reveal-mask-bottom {
+  from { clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0); }
+}
+
+@keyframes reveal-mask-top {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0); }
+}
