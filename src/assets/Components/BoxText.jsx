@@ -12,7 +12,7 @@ const BoxText = ({ text, width, distance, margin, size, position = 'left' }) => 
       <MaskReveal className={`w-full lg:w-fit ${width}`}>
         <div
           className={`font-text ${size} text-light-gray
-          bg-primary/35 rounded-lg p-4 ${width} ${distance} ${margin} 
+          bg-blue/35 rounded-lg p-4 ${width} ${distance} ${margin}
           ${borderSide} border-light-blue`}
         >
           {text}

@@ -5,7 +5,7 @@ import ScrollToTop from './ScrollToTop.jsx'
 
 const DefaultScreen = ({ children }) => {
   return (
-    <div className="min-h-screen flex flex-col bg-[linear-gradient(65deg,var(--color-secondary),var(--color-primary))] transition-colors">
+    <div className="min-h-screen flex flex-col bg-[linear-gradient(65deg,var(--color-black),var(--color-blue))] transition-colors">
       <Header />
 
       <main className="mb-30 flex-grow overflow-x-clip pt-[72px] sm:mb-24 lg:mb-24 xl:mb-20">

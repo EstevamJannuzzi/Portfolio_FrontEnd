@@ -1,3 +1,17 @@
+:root {
+  --blue: #091245;
+  --black: #000000;
+  --white: #FFFFFF;
+  --light-blue: #5B6DD2;
+  --light-gray: #F0F3F4;
+  --gray: #B0B4BE;
+  --dark-gray: #262A2C;
+  --purple: #6A0DAD;
+  --dark-red: #8B0000;
+  --green: #008000;
+  --yellow: #FFD700;
+}
+
 .mask-reveal {
   clip-path: inset(0);
 }

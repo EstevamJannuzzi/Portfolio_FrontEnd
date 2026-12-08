@@ -4,7 +4,7 @@ import { FaInstagram } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <div className='flex flex-col md:flex-row justify-between items-center w-full h-[90px] sm:h-[44px] lg:h-[54px] xl:h-[44px] font-text bg-primary fixed bottom-0 left-0 px-14 pt-2 sm:pt-0 pb-6 sm:pb-0 z-50'>
+    <div className='flex flex-col md:flex-row justify-between items-center w-full h-[90px] sm:h-[44px] lg:h-[54px] xl:h-[44px] font-text bg-blue fixed bottom-0 left-0 px-14 pt-2 sm:pt-0 pb-6 sm:pb-0 z-50'>
       <span className='text-center md:text-left text-[10px] sm:text-[14px]'>
         {new Date().getFullYear()} Feito por Estevam Jannuzzi&copy;. Todos os direitos reservados.
       </span>

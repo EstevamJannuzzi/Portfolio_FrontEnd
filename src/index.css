@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #091245; /* Blue */
-  --color-secondary: #000000; /* Black */
-  --color-white: #FFFFFF; /* White */
-  --color-light-blue: #5B6DD2; /* Light Blue */
-  --color-light-gray: #F0F3F4; /* Light Gray */
-  --color-gray: #B0B4BE; /* Gray */
-  --color-dark-gray: #262A2C; /* Dark Gray */
-  --color-purple: #6A0DAD; /* Purple */
-  --color-dark-red: #8B0000; /* Dark Red */
-  --color-green: #008000; /* Green */
-  --color-yellow: #FFD700; /* Yellow */
+  --color-blue: var(--blue);
+  --color-black: var(--black);
+  --color-white: var(--white);
+  --color-light-blue: var(--light-blue);
+  --color-light-gray: var(--light-gray);
+  --color-gray: var(--gray);
+  --color-dark-gray: var(--dark-gray);
+  --color-purple: var(--purple);
+  --color-dark-red: var(--dark-red);
+  --color-green: var(--green);
+  --color-yellow: var(--yellow);
 
   --font-family: "Bungee", sans-serif;
   --font-text: "Quicksand", sans-serif;

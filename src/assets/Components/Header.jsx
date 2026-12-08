@@ -73,7 +73,7 @@ export default function Header() {
   };
 
   return (
-    <header className="w-full flex items-center justify-between bg-primary sm:h-[60px] lg:h-[90px] gap-4 py-3 px-6 xl:py-0 fixed top-0 left-0 z-50 shadow-sm">
+    <header className="w-full flex items-center justify-between bg-blue sm:h-[60px] lg:h-[90px] gap-4 py-3 px-6 xl:py-0 fixed top-0 left-0 z-50 shadow-sm">
 
       {/* LOGO */}
       <div className="flex items-center gap-x-4 xl:gap-x-6 ml-0 sm:ml-90 lg:ml-6">
