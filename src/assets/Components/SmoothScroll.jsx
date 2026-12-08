@@ -17,7 +17,7 @@ export const scrollToElementSmooth = (target) => {
   if (!target) return
 
   if (lenisInstance) {
-    lenisInstance.scrollTo(target, { duration: 1.2, offset: -90 })
+    lenisInstance.scrollTo(target, { duration: 1.2 })
   } else {
     target.scrollIntoView({ behavior: 'smooth' })
   }

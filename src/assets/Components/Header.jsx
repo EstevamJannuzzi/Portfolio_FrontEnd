@@ -5,7 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import Pictures from "./Pictures";
 import { assetUrl } from "../../utils/paths.js";
-import { scrollToTopSmooth } from "./SmoothScroll.jsx";
+import { sectionRoutes } from "../../utils/sectionRoutes.js";
+import { scrollToElementSmooth, scrollToTopSmooth } from "./SmoothScroll.jsx";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -62,6 +63,15 @@ export default function Header() {
     scrollToTopSmooth();
   };
 
+  const handleNavigationClick = (to) => {
+    if (to === "/") {
+      scrollToTop();
+      return;
+    }
+
+    scrollToElementSmooth(document.getElementById(sectionRoutes[to]));
+  };
+
   return (
     <header className="w-full flex items-center justify-between bg-primary sm:h-[60px] lg:h-[90px] gap-4 py-3 px-6 xl:py-0 fixed top-0 left-0 z-50 shadow-sm">
 
@@ -87,7 +97,7 @@ export default function Header() {
             <Link
               key={link.to}
               to={link.to}
-              onClick={link.to === "/" ? scrollToTop : undefined}
+              onClick={() => handleNavigationClick(link.to)}
               className={`relative flex h-full items-center xl:items-end xl:pb-3 font-medium transition-all duration-300 ease-in-out cursor-pointer ${activeLinkTo === link.to
                 ? "text-light-blue text-[18px] scale-110"
                 : "text-white text-[14px] hover:text-light-blue hover:-translate-y-1 hover:scale-110"
@@ -157,7 +167,7 @@ export default function Header() {
                     <Link
                       to={link.to}
                       onClick={() => {
-                        if (link.to === "/") scrollToTop();
+                        handleNavigationClick(link.to);
                         setMenuOpen(false);
                       }}
                       className={`relative block text-lg font-medium text-center py-1 transition-all duration-300 ease-in-out cursor-pointer flex items-center justify-center ${activeLinkTo === link.to
