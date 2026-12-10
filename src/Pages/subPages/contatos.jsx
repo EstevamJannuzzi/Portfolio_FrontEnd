@@ -32,7 +32,7 @@ const Contatos = () => {
                 />
             </div>
 
-            <div className="relative mt-8 flex items-center justify-center">
+            <div className="relative mt-8 mb-14 sm:mb-30 xl:mb-60 flex items-center justify-center">
                 <div className="grid grid-cols-1 gap-4">
                     <Button
                         icon={<FaWhatsapp size={30} />}

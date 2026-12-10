@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import DefaultScreen from '../assets/Components/DefaultScreen.jsx'
-import Pictures from '../assets/Components/Pictures.jsx'
+
 import Apresentacao from './subPages/apresentacao.jsx'
 import Programacao from './subPages/programacao.jsx'
 import VidImagens from './subPages/vidimagens.jsx'
@@ -50,15 +50,6 @@ const Home = () => {
                 {/* Contatos */}
                 <Contatos />
 
-                <div className="flex w-full justify-center mt-8 mb-[-30px] sm:mb-[-52px] lg:mb-[-42px] xl:mb-[-36px]">
-                    <Pictures
-                        src={assetUrl('pics/Gremlin1080_Final.webp')}
-                        alt="Gremlin"
-                        width='w-[150px] sm:w-[210px] lg:w-[220px] xl:w-[390px]'
-                        margin='m-0'
-                        special='block fill-white drop-shadow-xl/50'
-                    />
-                </div>
             </div>
 
         </DefaultScreen>
