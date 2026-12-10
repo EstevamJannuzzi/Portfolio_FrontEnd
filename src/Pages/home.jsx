@@ -7,7 +7,6 @@ import VidImagens from './subPages/vidimagens.jsx'
 import WebCanais from './subPages/webcanais.jsx'
 import Curriculo from './subPages/curriculo.jsx'
 import Contatos from './subPages/contatos.jsx'
-import { assetUrl } from '../utils/paths.js'
 import { sectionRoutes } from '../utils/sectionRoutes.js'
 import { scrollToElementSmooth, scrollToTopSmooth } from '../assets/Components/SmoothScroll.jsx'
 

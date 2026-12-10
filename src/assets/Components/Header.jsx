@@ -21,7 +21,7 @@ export default function Header() {
     { name: "Home", to: "/" },
     { name: "Programação", to: "/programacao" },
     { name: "Web/Canais", to: "/webcanais" },
-    { name: "Vid/Imagens", to: "/vidimagens" },
+    { name: "Vídeos/Imagens", to: "/vidimagens" },
     { name: "Currículo", to: "/curriculo" },
     { name: "Contatos", to: "/contatos" },
   ];
