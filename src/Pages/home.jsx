@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import DefaultScreen from '../assets/Components/DefaultScreen.jsx'
-
 import Apresentacao from './subPages/apresentacao.jsx'
 import Programacao from './subPages/programacao.jsx'
 import VidImagens from './subPages/vidimagens.jsx'
@@ -49,7 +48,6 @@ const Home = () => {
 
                 {/* Contatos */}
                 <Contatos />
-
             </div>
 
         </DefaultScreen>

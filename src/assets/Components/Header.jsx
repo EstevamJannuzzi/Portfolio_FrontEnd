@@ -10,7 +10,11 @@ import { scrollToElementSmooth, scrollToTopSmooth } from "./SmoothScroll.jsx";
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const toggleMenu = () => setMenuOpen(!menuOpen);
+  const [isHeaderVisible, setIsHeaderVisible] = useState(true);
+  const toggleMenu = () => {
+    setMenuOpen((isOpen) => !isOpen);
+    setIsHeaderVisible(true);
+  };
   const location = useLocation();
   const [activeLinkTo, setActiveLinkTo] = useState(location.pathname);
   const links = [
@@ -21,6 +25,26 @@ export default function Header() {
     { name: "Currículo", to: "/curriculo" },
     { name: "Contatos", to: "/contatos" },
   ];
+
+  useEffect(() => {
+    let lastScrollY = window.scrollY;
+
+    const updateHeaderVisibility = () => {
+      const currentScrollY = Math.max(window.scrollY, 0);
+      const scrollDifference = currentScrollY - lastScrollY;
+
+      if (menuOpen || currentScrollY <= 10 || scrollDifference < -5) {
+        setIsHeaderVisible(true);
+      } else if (scrollDifference > 5) {
+        setIsHeaderVisible(false);
+      }
+
+      lastScrollY = currentScrollY;
+    };
+
+    window.addEventListener("scroll", updateHeaderVisibility, { passive: true });
+    return () => window.removeEventListener("scroll", updateHeaderVisibility);
+  }, [menuOpen]);
 
   useEffect(() => {
     const sectionLinks = [
@@ -73,7 +97,7 @@ export default function Header() {
   };
 
   return (
-    <header className="w-full flex items-center justify-between bg-blue sm:h-[60px] lg:h-[90px] gap-4 py-3 px-6 xl:py-0 fixed top-0 left-0 z-50 shadow-sm">
+    <header className={`w-full flex items-center justify-between bg-blue sm:h-[60px] lg:h-[90px] gap-4 py-3 px-6 xl:py-0 fixed top-0 left-0 z-50 shadow-sm transition-transform duration-300 ease-in-out ${isHeaderVisible ? "translate-y-0" : "-translate-y-full"}`}>
 
       {/* LOGO */}
       <div className="flex items-center gap-x-4 xl:gap-x-6 ml-0 sm:ml-90 lg:ml-6">
