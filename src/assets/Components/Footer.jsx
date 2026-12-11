@@ -57,7 +57,7 @@ const Footer = () => {
           </div>
 
           <div className='flex flex-col items-center md:items-start'>
-            <h2 className='mb-3 text-lg font-black text-light-blue'>Conteúdo</h2>
+            <h2 className='mb-3 text-lg font-black font-family text-light-blue'>Conteúdo</h2>
             <nav className='flex flex-col gap-y-2'>
               {links.map((link) => (
                 <Link
