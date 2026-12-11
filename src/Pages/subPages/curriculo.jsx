@@ -181,7 +181,7 @@ const Curriculo = () => {
                 </div>
             </div>
 
-            <div ref={chartsContainerRef} className="mt-10 flex min-h-40 justify-center px-4">
+            <div ref={chartsContainerRef} className="mt-4 flex min-h-40 justify-center px-4">
                 {shouldLoadCharts && (
                     <Suspense fallback={<div className="min-h-40" aria-hidden="true" />}>
                         <Charts
