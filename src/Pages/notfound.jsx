@@ -10,12 +10,12 @@ const NotFound = () => {
             <div className="w-full overflow-x-clip">
                 <div className='flex flex-col items-center justify-center gap-6'>
                     <Title
-                        text="Erro 404"
+                        text="ERRO 404"
                         size="text-[20px] sm:text-[32px] lg:text-[36px] xl:text-[50px]"
                         color="text-yellow"
                     />
                     <Title
-                        text="Pagina não encontrada"
+                        text="Página não encontrada"
                         size="text-[18px] sm:text-[38px] lg:text-[42px] xl:text-[56px]"
                         fontWeight="font-normal"
                         font="font-text"
