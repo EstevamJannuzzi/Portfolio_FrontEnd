@@ -1,7 +1,7 @@
 import React from 'react'
 import MaskReveal from './MaskReveal.jsx'
 
-const Title = ({ text, size, color='text-light-blue' }) => {
+const Title = ({ text, size, color='text-white' }) => {
     return (
         <MaskReveal direction="bottom">
             <h1 className={`text-4xl font-bold ${color} ${size}`}>

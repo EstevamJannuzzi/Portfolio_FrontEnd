@@ -26,7 +26,7 @@ const Charts = ({ title = 'Gráfico de rosca', data = [], size = 108 }) => {
     return (
         <div className="flex w-90 flex-col gap-6 rounded-lg border-l-12 border-light-blue bg-blue/35 px-6 py-8 text-light-gray sm:w-164 lg:w-180 xl:w-190">
             <header className="flex flex-col items-center gap-3 text-center">
-                <h2 className="text-[28px] font-bold leading-tight text-light-blue sm:text-[32px] lg:text-[36px] xl:text-[44px]">
+                <h2 className="text-[28px] font-bold leading-tight text-white sm:text-[32px] lg:text-[36px] xl:text-[44px]">
                     {title}
                 </h2>
                 <div
