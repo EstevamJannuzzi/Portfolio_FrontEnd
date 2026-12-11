@@ -23,7 +23,7 @@ export default function Header() {
     { name: "Web/Canais", to: "/webcanais" },
     { name: "Vídeos/Imagens", to: "/vidimagens" },
     { name: "Currículo", to: "/curriculo" },
-    { name: "Contatos", to: "/contatos" },
+    { name: "Contato", to: "/contatos" },
   ];
 
   useEffect(() => {

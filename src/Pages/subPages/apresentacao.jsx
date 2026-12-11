@@ -10,6 +10,9 @@ const Apresentacao = () => (
             <Title
                 text="Bem-vindo ao Portfólio de"
                 size="text-[14px] sm:text-[20px] lg:text-[24px] xl:text-[32px]"
+                color="text-light-blue"
+                font="font-text"
+                fontWeight="font-light"
             />
             <Title
                 text="Estevam Jannuzzi"

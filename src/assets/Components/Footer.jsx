@@ -14,6 +14,7 @@ const Footer = () => {
     { name: "Web/Canais", to: "/webcanais" },
     { name: "Vídeos/Imagens", to: "/vidimagens" },
     { name: "Currículo", to: "/curriculo" },
+    { name: "Contato", to: "/contatos" },
   ]
 
   const handleNavigationClick = (to) => {
@@ -50,7 +51,7 @@ const Footer = () => {
                 width="w-[36px] sm:w-[46px] lg:w-[72px]"
               />
             </Link>
-            <span className='text-[10px] sm:text-[14px]'>
+            <span className='text-[12px] lg:text-[14px]'>
               {new Date().getFullYear()} Feito por Estevam Jannuzzi&copy;.<br /> Todos os direitos reservados.
             </span>
           </div>
