@@ -23,7 +23,7 @@ export default function Header() {
     { name: "Web/Canais", to: "/webcanais" },
     { name: "Vídeos/Imagens", to: "/vidimagens" },
     { name: "Currículo", to: "/curriculo" },
-    { name: "Contato", to: "/contatos" },
+    { name: "Contato", to: "/contato" },
   ];
 
   useEffect(() => {
@@ -52,7 +52,7 @@ export default function Header() {
       { id: "webcanais", to: "/webcanais" },
       { id: "vidimagens", to: "/vidimagens" },
       { id: "curriculo", to: "/curriculo" },
-      { id: "contatos", to: "/contatos" },
+      { id: "contato", to: "/contato" },
     ];
     const homeRoutes = ["/", ...sectionLinks.map(({ to }) => to)];
 

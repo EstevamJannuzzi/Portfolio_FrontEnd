@@ -14,7 +14,7 @@ const Footer = () => {
     { name: "Web/Canais", to: "/webcanais" },
     { name: "Vídeos/Imagens", to: "/vidimagens" },
     { name: "Currículo", to: "/curriculo" },
-    { name: "Contato", to: "/contatos" },
+    { name: "Contato", to: "/contato" },
   ]
 
   const handleNavigationClick = (to) => {

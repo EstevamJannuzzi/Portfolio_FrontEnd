@@ -13,7 +13,7 @@ const AppRoutes = () => {
         <Route path="/webcanais" element={<Home />} />
         <Route path="/vidimagens" element={<Home />} />
         <Route path="/curriculo" element={<Home />} />
-        <Route path="/contatos" element={<Home />} />
+        <Route path="/contato" element={<Home />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Router>

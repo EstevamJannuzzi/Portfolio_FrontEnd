@@ -6,7 +6,7 @@ import Programacao from './subPages/programacao.jsx'
 import VidImagens from './subPages/vidimagens.jsx'
 import WebCanais from './subPages/webcanais.jsx'
 import Curriculo from './subPages/curriculo.jsx'
-import Contatos from './subPages/contatos.jsx'
+import Contato from './subPages/contato.jsx'
 import { sectionRoutes } from '../utils/sectionRoutes.js'
 import { scrollToElementSmooth, scrollToTopSmooth } from '../assets/Components/SmoothScroll.jsx'
 
@@ -45,8 +45,8 @@ const Home = () => {
                 {/* Currículo */}
                 <Curriculo />
 
-                {/* Contatos */}
-                <Contatos />
+                {/* Contato */}
+                <Contato />
             </div>
 
         </DefaultScreen>

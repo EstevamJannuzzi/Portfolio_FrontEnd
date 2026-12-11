@@ -3,6 +3,6 @@ export const sectionRoutes = {
     '/webcanais': 'webcanais',
     '/vidimagens': 'vidimagens',
     '/curriculo': 'curriculo',
-    '/contatos': 'contatos',
+    '/contato': 'contato',
     '/': 'home',
 }

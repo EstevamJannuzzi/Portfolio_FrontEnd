@@ -6,7 +6,7 @@ import Button from '../../assets/Components/Button.jsx'
 import { assetUrl } from '../../utils/paths.js'
 import openExternalLink from '../../utils/openExternalLink.js'
 
-const Contatos = () => {
+const Contato = () => {
     const handleContactClick = (link) => {
         if (link.startsWith('mailto:')) {
             window.location.href = link
@@ -16,7 +16,7 @@ const Contatos = () => {
     }
 
     return (
-        <section id="contatos" className="relative isolate scroll-mt-24 py-24 before:absolute before:inset-y-0 before:left-1/2 before:w-[200vw] before:-translate-x-1/2 before:-z-10 before:[clip-path:polygon(0_14%,100%_0,100%_86%,0_100%)] before:bg-[linear-gradient(35deg,var(--color-dark-red)_0%,var(--color-black)_65%)] before:content-['']">
+        <section id="contato" className="relative isolate scroll-mt-24 py-24 before:absolute before:inset-y-0 before:left-1/2 before:w-[200vw] before:-translate-x-1/2 before:-z-10 before:[clip-path:polygon(0_14%,100%_0,100%_86%,0_100%)] before:bg-[linear-gradient(35deg,var(--color-dark-red)_0%,var(--color-black)_65%)] before:content-['']">
             <div className="flex flex-col items-center justify-center gap-2 text-center">
                 <Title
                     text="Contato"
@@ -26,8 +26,8 @@ const Contatos = () => {
 
             <div className="mt-10 mb-2 flex items-center justify-center">
                 <Pictures
-                    src={assetUrl('pics/ContatosDing.webp')}
-                    alt="Contatos Ding"
+                    src={assetUrl('pics/ContatoDing.webp')}
+                    alt="Contato Ding"
                     width="w-[200px] sm:w-[180px] lg:w-[260px] xl:w-[280px]"
                 />
             </div>
@@ -46,4 +46,4 @@ const Contatos = () => {
     )
 }
 
-export default Contatos
+export default Contato
