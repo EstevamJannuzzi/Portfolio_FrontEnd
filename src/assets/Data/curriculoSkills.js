@@ -20,7 +20,7 @@ const curriculoSkills = [
     { category: 'Computação Gráfica', label: 'After Effects', value: 65 },
     { category: 'Computação Gráfica', label: 'Premiere', value: 85 },
     { category: 'Computação Gráfica', label: 'Media Encore', value: 90 },
-    { category: 'Computação Gráfica', label: 'Substance 3D Painter', value: 75 },
+    { category: 'Computação Gráfica', label: 'Subs. 3D Painter', value: 75 },
     { category: 'Computação Gráfica', label: 'KeyShot', value: 65 },
     { category: 'Computação Gráfica', label: 'Figma', value: 60 },
 ]
