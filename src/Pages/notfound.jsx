@@ -12,11 +12,13 @@ const NotFound = () => {
                     <Title
                         text="Erro 404"
                         size="text-[20px] sm:text-[32px] lg:text-[36px] xl:text-[50px]"
+                        color="text-yellow"
                     />
                     <Title
                         text="Pagina não encontrada"
-                        size="text-[26px] sm:text-[38px] lg:text-[42px] xl:text-[56px]"
-                        color="text-white"
+                        size="text-[18px] sm:text-[38px] lg:text-[42px] xl:text-[56px]"
+                        fontWeight="font-normal"
+                        font="font-text"
                     />
                 </div>
             </div>
@@ -25,7 +27,7 @@ const NotFound = () => {
                     src={assetUrl('pics/latarefrigerante.webp')}
                     alt="Gremlin"
                     width='w-[140px]'
-                    margin='m-0'
+                    margin='mb-40 sm:mb-60 lg:mb-80'
                     special='block fill-white drop-shadow-xl/50'
                 />
             </div>
