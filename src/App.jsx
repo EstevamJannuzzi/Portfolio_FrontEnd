@@ -1,5 +1,6 @@
 import Routes from './Routes/Routes.jsx'
 import SmoothScroll from './assets/Components/SmoothScroll.jsx'
+import PopUp from './assets/Components/PopUp.jsx'
 
 function App() {
 
@@ -8,6 +9,7 @@ function App() {
     <div>
       <SmoothScroll />
       <Routes />
+      <PopUp />
     </div>
   </>
   )
