@@ -9,15 +9,22 @@ const Apresentacao = () => (
         <div className='flex flex-col items-center justify-center gap-2'>
             <Title
                 text="Bem-vindo ao Portfólio de"
-                size="text-[14px] sm:text-[20px] lg:text-[24px] xl:text-[32px]"
+                size="text-[18px] sm:text-[20px] lg:text-[24px] xl:text-[32px]"
                 color="text-light-blue"
                 font="font-text"
                 fontWeight="font-light"
             />
             <Title
                 text="Estevam Jannuzzi"
-                size="text-[26px] sm:text-[38px] lg:text-[42px] xl:text-[56px]"
+                size="text-[32px] sm:text-[38px] lg:text-[42px] xl:text-[56px]"
                 color="text-white"
+            />
+            <Title
+                text="Dev Front-end | Designer | 3D Generalista"
+                size="text-[12px] sm:text-[14px] xl:text-[18px]"
+                color="text-light-gray"
+                font="font-text"
+                fontWeight="font-light"
             />
         </div>
 
