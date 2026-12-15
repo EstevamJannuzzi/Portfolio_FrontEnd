@@ -1,5 +1,11 @@
-import React, { useId, useRef } from 'react'
-import { motion, useInView } from 'framer-motion'
+import React, { useEffect, useId, useRef, useState } from 'react'
+import {
+    animate,
+    motion,
+    useInView,
+    useMotionValue,
+    useTransform,
+} from 'framer-motion'
 
 const defaultColors = [
     'var(--color-light-blue)',
@@ -9,7 +15,62 @@ const defaultColors = [
     'var(--color-yellow)',
 ]
 
-const Charts = ({ title = 'Gráfico de rosca', data = [], size = 108 }) => {
+const SkillBar = ({ item, index, isInView }) => {
+    const progress = useMotionValue(0)
+    const width = useTransform(progress, (value) => `${value}%`)
+    const [displayValue, setDisplayValue] = useState(0)
+
+    useEffect(() => {
+        if (!isInView) {
+            progress.set(0)
+            setDisplayValue(0)
+            return
+        }
+
+        const animation = animate(progress, item.value, {
+            duration: 1.2,
+            delay: index * 0.06,
+            ease: 'easeOut',
+            onUpdate: (value) => setDisplayValue(Math.round(value)),
+        })
+
+        return () => animation.stop()
+    }, [index, isInView, item.value, progress])
+
+    return (
+        <div
+            className="grid w-full items-center gap-2"
+            style={{
+                gridTemplateColumns: '6.4rem minmax(0, 1fr) 2.5rem',
+            }}
+        >
+            <span className="w-28 shrink-0 text-left font-text text-sm">
+                {item.label}
+            </span>
+            <div
+                className="h-1 w-full min-w-0 overflow-hidden rounded-full bg-current/15"
+                role="img"
+                aria-label={`${item.label}: ${item.value}%`}
+            >
+                <motion.div
+                    className="h-full rounded-full"
+                    style={{
+                        backgroundColor: item.color,
+                        width,
+                    }}
+                />
+            </div>
+            <span
+                aria-hidden="true"
+                className="min-w-10 text-left font-text text-[10px] font-bold"
+            >
+                {displayValue}%
+            </span>
+        </div>
+    )
+}
+
+const Charts = ({ title = 'Gráfico de barras', data = [], size = 108 }) => {
     const chartId = useId()
     const chartRef = useRef(null)
     const isInView = useInView(chartRef, { once: true })
@@ -51,39 +112,11 @@ const Charts = ({ title = 'Gráfico de rosca', data = [], size = 108 }) => {
                                         key={`${category}-${item.label}-${index}`}
                                         className="flex flex-col items-start gap-2"
                                     >
-                                        <div
-                                            className="grid w-full items-center gap-2"
-                                            style={{
-                                                gridTemplateColumns: '6.4rem minmax(0, 1fr) 2.5rem',
-                                            }}
-                                        >
-                                            <span className="w-28 shrink-0 text-left font-text text-sm">
-                                                {item.label}
-                                            </span>
-                                            <div
-                                                className="h-1 w-full min-w-0 overflow-hidden rounded-full bg-current/15"
-                                                role="img"
-                                                aria-label={`${item.label}: ${item.value}%`}
-                                            >
-                                                <motion.div
-                                                    className="h-full rounded-full"
-                                                    style={{ backgroundColor: item.color }}
-                                                    initial={{ width: 0 }}
-                                                    animate={{ width: isInView ? `${item.value}%` : 0 }}
-                                                    transition={{
-                                                        duration: 1.2,
-                                                        delay: index * 0.06,
-                                                        ease: 'easeOut',
-                                                    }}
-                                                />
-                                            </div>
-                                            <span
-                                                aria-hidden="true"
-                                                className="min-w-10 text-left font-text text-[10px] font-bold"
-                                            >
-                                                {item.value}%
-                                            </span>
-                                        </div>
+                                        <SkillBar
+                                            item={item}
+                                            index={index}
+                                            isInView={isInView}
+                                        />
                                     </div>
                                 )
                             })}
