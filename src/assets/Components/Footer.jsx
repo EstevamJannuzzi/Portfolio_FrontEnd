@@ -73,16 +73,16 @@ const Footer = () => {
           </div>
 
           <div className='flex flex-col items-center md:items-end'>
-            <a
-              href='https://wa.me/5511952029128?text=Olá! Como posso te ajudar?'
-              target='_blank'
-              rel='noopener noreferrer'
-              className='flex items-center gap-2 text-sm transition-colors hover:text-light-blue'
-            >
-              <FaWhatsapp size={24} />
-              +55 11 95202-9128
-            </a>
             <div className='mt-4 flex gap-4'>
+              <a
+                href='https://wa.me/5511952029128?text=Olá! Como posso te ajudar?'
+                target='_blank'
+                rel='noopener noreferrer'
+                aria-label='WhatsApp'
+                className='cursor-pointer bg-transparent border-none p-0 hover:text-light-blue'
+              >
+                <FaWhatsapp size={38} />
+              </a>
               <a href='https://www.linkedin.com/in/estevam-jannuzzi-217355bb/' target='_blank' rel='noopener noreferrer' aria-label='LinkedIn' className='cursor-pointer bg-transparent border-none p-0 hover:text-light-blue'>
                 <PiLinkedinLogo size={38} />
               </a>
