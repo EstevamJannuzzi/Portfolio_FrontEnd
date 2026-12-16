@@ -5,7 +5,7 @@ const BoxText = ({ text, width, distance, margin, size, position = 'left' }) => 
   const isRight = position === 'right'
   const borderSide = isRight
     ? ''
-    : 'border-l-12 border-light-blue'
+    : 'border-l-12 border-dark-red'
   const background = isRight
     ? ''
     : 'bg-blue/35 rounded-lg p-4'
