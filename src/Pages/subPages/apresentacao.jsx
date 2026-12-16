@@ -22,7 +22,7 @@ const Apresentacao = () => (
             <Title
                 text="Dev Front-end | Designer | 3D Generalista"
                 size="text-[12px] sm:text-[14px] xl:text-[18px]"
-                color="text-light-gray"
+                color="text-yellow"
                 font="font-text"
                 fontWeight="font-light"
             />
