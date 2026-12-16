@@ -41,27 +41,43 @@ const Apresentacao = () => (
                 margin="m-0 md:mb-0 lg:mb-0 lg:mr-0"
                 size="text-[12px] sm:text-[18px]"
             />
-            <Pictures
-                src={assetUrl('pics/dingbo.webp')}
-                alt="DingBo"
-                width='w-full max-w-[320px] lg:w-[400px] lg:max-w-none xl:w-[420px]'
-                margin='m-0 lg:ml-0'
-                distance='z-10 relative'
-                special='block'
-                effect
-            />
+            <div className='relative z-10 w-full max-w-[320px] lg:w-[400px] lg:max-w-none xl:w-[420px]'>
+                <img
+                    src={assetUrl('pics/Esboco_DingBo.webp')}
+                    alt=""
+                    aria-hidden="true"
+                    className='pointer-events-none absolute -bottom-6 left-[68%] z-[-1] w-[92%] -translate-x-1/2 -rotate-2 opacity-45'
+                />
+                <Pictures
+                    src={assetUrl('pics/dingbo.webp')}
+                    alt="DingBo"
+                    width='w-full'
+                    margin='m-0'
+                    distance='relative z-10'
+                    special='block'
+                    effect
+                />
+            </div>
         </div>
 
         <div className='mx-auto mt-28 mb-12 flex w-full flex-col items-center justify-center gap-6 px-4 lg:mt-22 lg:px-0 lg:flex-row lg:gap-10'>
-            <Pictures
-                src={assetUrl('pics/carnivor.webp')}
-                alt="Carnivor"
-                width='w-full max-w-[320px] lg:w-[400px] lg:max-w-none xl:w-[380px]'
-                margin='m-0 lg:ml-0'
-                distance='z-10 relative'
-                special='block'
-                effect
-            />
+            <div className='relative z-10 w-full max-w-[320px] lg:w-[400px] lg:max-w-none xl:w-[380px]'>
+                <img
+                    src={assetUrl('pics/Esboco_Planta_Carnívora.webp')}
+                    alt=""
+                    aria-hidden="true"
+                    className='pointer-events-none absolute bottom-6 left-[20%] z-[-1] w-[92%] -translate-x-1/2 -rotate-20 opacity-45'
+                />
+                <Pictures
+                    src={assetUrl('pics/carnivor.webp')}
+                    alt="Carnivor"
+                    width='w-full'
+                    margin='m-0'
+                    distance='relative z-10'
+                    special='block'
+                    effect
+                />
+            </div>
             <BoxText
                 text={
                     <>
@@ -101,27 +117,43 @@ const Apresentacao = () => (
                 margin="m-0 md:mb-0 lg:mb-0 lg:mr-0"
                 size="text-[12px] sm:text-[18px]"
             />
-            <Pictures
-                src={assetUrl('pics/gremlin.webp')}
-                alt="Gremlin"
-                width='w-full max-w-[320px] lg:w-[460px] lg:max-w-none xl:w-[440px]'
-                margin='m-0 lg:ml-0 lg:mt-0'
-                distance='z-10 relative'
-                special='block'
-                effect
-            />
+            <div className='relative z-10 w-full max-w-[320px] lg:w-[460px] lg:max-w-none xl:w-[440px]'>
+                <img
+                    src={assetUrl('pics/Esboco_Gremlin.webp')}
+                    alt=""
+                    aria-hidden="true"
+                    className='pointer-events-none absolute -bottom-6 left-[68%] z-[-1] w-[92%] -translate-x-1/2 rotate-8 opacity-45'
+                />
+                <Pictures
+                    src={assetUrl('pics/gremlin.webp')}
+                    alt="Gremlin"
+                    width='w-full'
+                    margin='m-0 lg:ml-0 lg:mt-0'
+                    distance='relative z-10'
+                    special='block'
+                    effect
+                />
+            </div>
         </div>
 
         <div className='mx-auto mt-30 mb-4 flex w-full flex-col items-center justify-center gap-6 px-4 sm:mt-8 lg:px-0 lg:flex-row lg:gap-10'>
-            <Pictures
-                src={assetUrl('pics/joystick.webp')}
-                alt="Joystick"
-                width='w-full max-w-[320px] lg:w-[420px] lg:max-w-none xl:w-[300px]'
-                margin='m-0 lg:ml-0'
-                distance='z-10 relative'
-                special='block'
-                effect
-            />
+            <div className='relative z-10 w-full max-w-[320px] lg:w-[420px] lg:max-w-none xl:w-[300px]'>
+                <img
+                    src={assetUrl('pics/Esboco_Joystick.webp')}
+                    alt=""
+                    aria-hidden="true"
+                    className='pointer-events-none absolute bottom-6 left-[8%] z-[-1] w-[100%] -translate-x-1/2 -rotate-20 opacity-45'
+                />
+                <Pictures
+                    src={assetUrl('pics/joystick.webp')}
+                    alt="Joystick"
+                    width='w-full'
+                    margin='m-0 lg:ml-0'
+                    distance='relative z-10'
+                    special='block'
+                    effect
+                />
+            </div>
             <BoxText
                 text={
                     <>
