@@ -7,8 +7,21 @@ const Pictures = ({
   height,
   margin,
   distance,
-  special
+  special,
+  effect = false
 }) => {
+  if (effect) {
+    return (
+      <div className={`relative isolate ${width} ${height} ${margin} ${distance}`}>
+        <img
+          src={src}
+          alt={alt}
+          className={`relative z-10 block h-auto w-full drop-shadow-[0_14px_12px_rgba(0,0,0,0.75)] ${special}`}
+        />
+      </div>
+    )
+  }
+
   return (
     <img
       src={src}

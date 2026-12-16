@@ -36,7 +36,7 @@ const Apresentacao = () => (
                         <p>Minha trajetória profissional começou no design gráfico e na computação gráfica, com experiência em modelagem 3D, texturização, animação, composição e criação de experiências visuais. Hoje, utilizo essa bagagem junto à programação para desenvolver aplicações web que combinam código, usabilidade e qualidade visual.</p>
                     </>
                 }
-                width="w-full lg:w-auto lg:max-w-80 xl:max-w-90"
+                width="w-full lg:w-96 lg:max-w-96 xl:w-[420px] xl:max-w-[420px]"
                 distance="z-20 relative"
                 margin="m-0 md:mb-0 lg:mb-0 lg:mr-0"
                 size="text-[12px] sm:text-[18px]"
@@ -48,6 +48,7 @@ const Apresentacao = () => (
                 margin='m-0 lg:ml-0'
                 distance='z-10 relative'
                 special='block'
+                effect
             />
         </div>
 
@@ -55,15 +56,16 @@ const Apresentacao = () => (
             <Pictures
                 src={assetUrl('pics/carnivor.webp')}
                 alt="Carnivor"
-                width='w-full max-w-[320px] lg:w-[400px] lg:max-w-none xl:w-[480px]'
+                width='w-full max-w-[320px] lg:w-[400px] lg:max-w-none xl:w-[380px]'
                 margin='m-0 lg:ml-0'
                 distance='z-10 relative'
                 special='block'
+                effect
             />
             <BoxText
                 text={
                     <>
-                        <h3 className="mb-2"><strong>O que faço</strong></h3>
+                        <h3 className="mb-2 text-yellow"><strong>O que faço</strong></h3>
                         <ul className="list-disc space-y-1 pl-5">
                             <li>Desenvolvimento de aplicações web com React.js</li>
                             <li>Desenvolvimento de interfaces responsivas e interativas</li>
@@ -75,7 +77,7 @@ const Apresentacao = () => (
                         </ul>
                     </>
                 }
-                width="w-full lg:w-auto lg:max-w-80 xl:max-w-90"
+                width="w-full lg:w-96 lg:max-w-96 xl:w-[420px] xl:max-w-[420px]"
                 distance="z-20 relative"
                 position='right'
                 margin="m-0 lg:mt-0 lg:ml-0"
@@ -87,14 +89,14 @@ const Apresentacao = () => (
             <BoxText
                 text={
                     <>
-                        <h3 className="mb-2"><strong>Meu diferencial</strong></h3>
+                        <h3 className="mb-2 text-yellow"><strong>Meu diferencial</strong></h3>
                         <p>Acredito que uma boa aplicação não precisa escolher entre tecnologia e criatividade.</p><br />
                         <p>Minha experiência em computação gráfica me permite olhar para uma interface não apenas como código, mas também como uma experiência visual. Isso me ajuda a pensar em composição, animação, interação, iluminação, profundidade e narrativa visual — conhecimentos que hoje levo para o desenvolvimento web.</p><br />
-                        <p>Código + Design + 3D</p><br />
+                        <p className="text-yellow">Código + Design + 3D</p><br />
                         <p>É nessa interseção que quero continuar evoluindo como desenvolvedor.</p>
                     </>
                 }
-                width="w-full lg:w-auto lg:max-w-80 xl:max-w-90"
+                width="w-full lg:w-96 lg:max-w-96 xl:w-[420px] xl:max-w-[420px]"
                 distance="z-20 relative"
                 margin="m-0 md:mb-0 lg:mb-0 lg:mr-0"
                 size="text-[12px] sm:text-[18px]"
@@ -106,6 +108,7 @@ const Apresentacao = () => (
                 margin='m-0 lg:ml-0 lg:mt-0'
                 distance='z-10 relative'
                 special='block'
+                effect
             />
         </div>
 
@@ -113,21 +116,22 @@ const Apresentacao = () => (
             <Pictures
                 src={assetUrl('pics/joystick.webp')}
                 alt="Joystick"
-                width='w-full max-w-[320px] lg:w-[420px] lg:max-w-none xl:w-[400px]'
+                width='w-full max-w-[320px] lg:w-[420px] lg:max-w-none xl:w-[300px]'
                 margin='m-0 lg:ml-0'
                 distance='z-10 relative'
                 special='block'
+                effect
             />
             <BoxText
                 text={
                     <>
-                        <h3 className="mb-2"><strong>Atualmente</strong></h3>
+                        <h3 className="mb-2 text-yellow"><strong>Atualmente</strong></h3>
                         <p>Estou direcionando minha carreira para desenvolvimento web, com foco em oportunidades como Desenvolvedor Front-end / React.js, enquanto continuo explorando a aplicação da computação gráfica e do 3D na web.</p><br />
                         <p>Estou aberto a oportunidades profissionais, projetos e colaborações.</p><br />
-                        <p>Vamos criar algo?</p>
+                        <p className="text-center text-yellow font-family"><strong>VAMOS CRIAR ALGO?</strong></p>
                     </>
                 }
-                width="w-full lg:w-auto lg:max-w-80 xl:max-w-90"
+                width="w-full lg:w-96 lg:max-w-96 xl:w-[420px] xl:max-w-[420px]"
                 distance="z-20 relative"
                 position='right'
                 margin="m-0 lg:mt-0 lg:ml-0"
