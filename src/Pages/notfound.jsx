@@ -28,7 +28,7 @@ const NotFound = () => {
                     alt="Gremlin"
                     width='w-[140px]'
                     margin='mb-40 sm:mb-60 lg:mb-80'
-                    special='block fill-white drop-shadow-xl/50'
+                    special='block fill-white drop-shadow-xl/50 pointer-events-none'
                 />
             </div>
         </DefaultScreen>
