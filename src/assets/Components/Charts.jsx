@@ -104,7 +104,7 @@ const Charts = ({ title = 'Gráfico de barras', data = [], size = 108 }) => {
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
                 {Object.entries(groups).map(([category, items]) => (
                     <section key={`${chartId}-${category}`} className="flex min-w-0 flex-col gap-3">
-                        <h4 className="font-family text-base font-semibold">{category}</h4>
+                        <h4 className="font-family text-base font-bold text-gray">{category}:</h4>
                         <div className="grid grid-cols-1 gap-3">
                             {items.map((item, index) => {
                                 return (

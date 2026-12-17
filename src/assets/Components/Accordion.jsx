@@ -3,7 +3,8 @@ import React from 'react'
 const Accordion = ({
   title,
   description,
-  size = "text-[12px] sm:text-[18px]",
+  titleSize = "text-[14px] sm:text-[22px]",
+  descriptionSize = "text-[12px] sm:text-[18px]",
   isOpen,
   onToggle
 }) => {
@@ -18,7 +19,7 @@ const Accordion = ({
         aria-expanded={isOpen}
       >
         <h2
-          className={`text-[${size}] text-left text-light-gray`}
+          className={`${titleSize} text-left font-bold text-gray`}
         >
           {title}
         </h2>
@@ -50,7 +51,7 @@ const Accordion = ({
       >
         <div className="overflow-hidden">
           <div
-            className={`space-y-4 text-left font-text ${size} text-light-gray`}
+            className={`space-y-4 text-left font-text ${descriptionSize} text-light-gray`}
           >
             {description}
           </div>

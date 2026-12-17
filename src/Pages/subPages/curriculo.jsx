@@ -44,7 +44,7 @@ const Curriculo = () => {
                         src={assetUrl('pics/User.webp')}
                         alt="Estevam Jannuzzi"
                         width="w-20 sm:w-28 lg:w-26 xl:w-40"
-                        special="rounded-full outline-2 outline-offset-6 outline-solid outline-light-blue"
+                        special="rounded-full outline-2 outline-offset-6 outline-solid outline-light-blue pointer-events-none"
                     />
 
                     <Button
@@ -76,8 +76,8 @@ const Curriculo = () => {
                         title="Formação Acadêmica:"
                         description={
                             <>
-                                <p>Graduado em Design Gráfico - Faculdade UNIP – Concluído 12/2011</p>
-                                <p>Ensino Médio Técnico em Eletrônica – Colégio S.A.A. – Concluído 12/1997</p>
+                                <p><strong className="text-yellow">Graduado em Design Gráfico - </strong>Faculdade UNIP – Concluído 12/2011</p>
+                                <p><strong className="text-yellow">Ensino Médio Técnico em Eletrônica –</strong> Colégio S.A.A. – Concluído 12/1997</p>
                             </>
                         }
                         isOpen={openAccordions.has(1)}
@@ -88,8 +88,8 @@ const Curriculo = () => {
                         title="Idiomas:"
                         description={
                             <>
-                                <p>Inglês - Intermediário</p>
-                                <p>Espanhol - Básico</p>
+                                <p><strong className="text-yellow">Inglês -</strong>  Intermediário</p>
+                                <p><strong className="text-yellow">Espanhol -</strong> Básico</p>
                             </>
                         }
                         isOpen={openAccordions.has(2)}
@@ -100,18 +100,18 @@ const Curriculo = () => {
                         title="Experiência Profissional:"
                         description={
                             <>
-                                <p><strong>MENTALPLUS®</strong></p>
-                                <p><strong>DESENVOLVEDOR Front-End (Freelancer)</strong></p>
-                                <p className="pl-4">01/2022 - Atual</p>
+                                <p><strong className="text-yellow">MENTALPLUS®</strong></p>
+                                <p><strong className="text-yellow">DESENVOLVEDOR Front-End (Freelancer)</strong></p>
+                                <p className="pl-4 text-gray">01/2022 - Atual</p>
                                 <p className="pl-4">Desenvolvimento e manutenção de aplicações web utilizando React.js, JavaScript e Python.</p>
                                 <p className="pl-4 mb-4">Desenvolvimento de interfaces e funcionalidades para aplicações web.</p>
                                 <p className="pl-4 mb-4">Integração e manutenção de componentes e funcionalidades existentes.</p>
                                 <p className="pl-4 mb-4">Manutenção e evolução do site da empresa.</p>
                                 <p className="pl-4 mb-4">Colaboração na criação de soluções digitais combinando desenvolvimento de software, design e conteúdo visual.</p>
                                 <br />
-                                <p><strong>IZOTONIC STUDIOS</strong></p>
-                                <p><strong>ARTISTA 3D / 3D ARTIST (Freelancer)</strong></p>
-                                <p className="pl-4">01/2016 - Atual</p>
+                                <p><strong className="text-yellow">IZOTONIC STUDIOS</strong></p>
+                                <p><strong className="text-yellow">ARTISTA 3D / 3D ARTIST (Freelancer)</strong></p>
+                                <p className="pl-4 text-gray">01/2016 - Atual</p>
                                 <p className="pl-4">Atuação como freelancer em projetos de desenvolvimento de games, produzindo conteúdo visual e assets 3D para jogos.</p>
                                 <p className="pl-4 mb-4">Principais atividades:</p>
                                 <ul className="mb-4 list-disc space-y-2 pl-10">
@@ -125,9 +125,9 @@ const Curriculo = () => {
                                     <li>Criação e preparação de conteúdo visual para integração aos projetos</li>
                                 </ul>
                                 <br />
-                                <p><strong>LUBRIN</strong></p>
-                                <p><strong>DESIGNER GRÁFICO</strong></p>
-                                <p className="pl-4">04/2011 - 12/2014</p>
+                                <p><strong className="text-yellow">LUBRIN</strong></p>
+                                <p><strong className="text-yellow">DESIGNER GRÁFICO</strong></p>
+                                <p className="pl-4 text-gray">04/2011 - 12/2014</p>
                                 <p className="pl-4">Atuação na criação de projetos visuais e conteúdos digitais para uma empresa da área de engenharia.</p>
                                 <p className="pl-4">Principais atividades:</p>
                                 <ul className="mb-4 list-disc space-y-2 pl-10">
@@ -150,7 +150,7 @@ const Curriculo = () => {
                     <Accordion
                         title="Participações:"
                         description={
-                            <p>Experiência em eventos e competições do setor: Big Festival, Campus Party, Game Jam (campeão em 2019) e mentor no Game Jam+.</p>
+                            <p><strong className="text-yellow">Experiência em eventos e competições do setor:</strong> Big Festival, Campus Party, Game Jam (campeão em 2019) e mentor no Game Jam+.</p>
                         }
                         isOpen={openAccordions.has(4)}
                         onToggle={() => toggleAccordion(4)}

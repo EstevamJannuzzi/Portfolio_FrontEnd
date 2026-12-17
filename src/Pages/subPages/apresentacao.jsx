@@ -22,7 +22,7 @@ const SketchParallaxPicture = ({ sketch, src, alt, width, sketchClassName, margi
                 alt=""
                 aria-hidden="true"
                 style={{ y: isInView ? sketchY : 0 }}
-                className={sketchClassName}
+                className={`pointer-events-none ${sketchClassName}`}
             />
             <motion.div style={{ y: isInView ? pictureY : 0 }}>
                 <Pictures
@@ -31,7 +31,7 @@ const SketchParallaxPicture = ({ sketch, src, alt, width, sketchClassName, margi
                     width='w-full'
                     margin={margin}
                     distance='relative z-10'
-                    special='block'
+                    special='block pointer-events-none'
                     effect
                 />
             </motion.div>

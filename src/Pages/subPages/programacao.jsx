@@ -35,6 +35,7 @@ const Programacao = () => {
                                 alt={programacao.alt}
                                 width="w-[160px] sm:w-[140px] lg:w-[180px] xl:w-[200px]"
                                 margin="mb-4"
+                                special="pointer-events-none"
                             />
 
                             <Button

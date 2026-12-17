@@ -49,6 +49,7 @@ const Footer = () => {
                 src={assetUrl('pics/logo.webp')}
                 alt="Logo"
                 width="w-[36px] sm:w-[46px] lg:w-[72px]"
+                special="pointer-events-none"
               />
             </Link>
             <span className='text-[12px] lg:text-[14px]'>
@@ -57,7 +58,7 @@ const Footer = () => {
           </div>
 
           <div className='flex flex-col items-center md:items-start'>
-            <h2 className='mb-3 text-lg font-black font-family text-light-blue'>Conteúdo</h2>
+            <h2 className='mb-3 text-lg font-black font-family text-light-blue'>Navegue</h2>
             <nav className='flex flex-col gap-y-2'>
               {links.map((link) => (
                 <Link

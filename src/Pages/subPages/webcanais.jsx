@@ -35,6 +35,7 @@ const WebCanais = () => {
                                     alt={site.alt}
                                     width="w-[220px] sm:w-[200px] lg:w-[240px] xl:w-[340px]"
                                     margin="mb-4"
+                                    special="pointer-events-none"
                                 />
 
                                 <Button
@@ -69,6 +70,7 @@ const WebCanais = () => {
                                     alt={canal.alt}
                                     width="w-[220px] sm:w-[200px] lg:w-[240px] xl:w-[340px]"
                                     margin="mb-4"
+                                    special="pointer-events-none"
                                 />
 
                                 <Button

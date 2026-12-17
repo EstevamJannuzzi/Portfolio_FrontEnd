@@ -110,6 +110,7 @@ export default function Header() {
             src={assetUrl('pics/logo.webp')}
             alt="Logo"
             width="w-[36px] sm:w-[46px] lg:w-[72px]"
+            special="pointer-events-none"
           />
         </Link>
       </div>

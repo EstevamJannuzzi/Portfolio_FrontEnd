@@ -28,7 +28,7 @@ const Contato = () => {
                 <Pictures
                     src={assetUrl('pics/ContatoDing.webp')}
                     alt="Contato Ding"
-                    width="w-[200px] sm:w-[180px] lg:w-[260px] xl:w-[280px]"
+                    width="w-[200px] sm:w-[200px] lg:w-[280px] xl:w-[340px]"
                 />
             </div>
 
