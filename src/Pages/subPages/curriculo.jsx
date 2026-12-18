@@ -24,8 +24,8 @@ const Curriculo = () => {
 
     const handleDownloadPresentation = () => {
         const anchor = document.createElement('a')
-        anchor.href = assetUrl('ppt/Apresentacao_Portfolio_Estevam_V4.ppsx')
-        anchor.download = 'Apresentacao_Portfolio_Estevam_V4.ppsx'
+        anchor.href = assetUrl('ppt/Apresentacao_Portfolio_Estevam_V5.ppsx')
+        anchor.download = 'Apresentacao_Portfolio_Estevam_V5.ppsx'
         document.body.appendChild(anchor)
         anchor.click()
         document.body.removeChild(anchor)
