@@ -149,7 +149,7 @@ const Curriculo = () => {
                     <Accordion
                         title="Participações:"
                         description={
-                            <p><strong className="text-yellow">Experiência em eventos e competições do setor:</strong> Big Festival, Campus Party, Game Jam (campeão em 2019) e mentor no Game Jam+.</p>
+                            <p><strong className="text-yellow">Experiência em eventos e competições do setor:</strong> <br /> Big Festival, Campus Party, Game Jam (campeão em 2019) e mentor no Game Jam+.</p>
                         }
                         isOpen={openAccordions.has(4)}
                         onToggle={() => toggleAccordion(4)}
