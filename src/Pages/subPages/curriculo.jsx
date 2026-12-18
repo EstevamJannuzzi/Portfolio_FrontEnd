@@ -101,7 +101,7 @@ const Curriculo = () => {
                         description={
                             <>
                                 <p><strong className="text-yellow">MENTALPLUS®</strong></p>
-                                <p className="pl-4 text-gray">DESENVOLVEDOR Front-End (Freelancer) | 01/2022 - Atual</p>
+                                <p className="pl-4 text-gray">DESENVOLVEDOR FRONT-END (Freelancer) | 01/2022 - Atual</p>
                                 <p className="pl-4">Desenvolvimento e manutenção de aplicações web utilizando React.js, JavaScript e Python.</p>
                                 <p className="pl-4 mb-4">Desenvolvimento de interfaces e funcionalidades para aplicações web.</p>
                                 <p className="pl-4 mb-4">Integração e manutenção de componentes e funcionalidades existentes.</p>
@@ -110,7 +110,7 @@ const Curriculo = () => {
                                 <br />
 
                                 <p><strong className="text-yellow">IZOTONIC STUDIOS</strong></p>
-                                <p className="pl-4 text-gray">ARTISTA 3D / 3D ARTIST (Freelancer) | 01/2016 - Atual</p>
+                                <p className="pl-4 text-gray">3D GENERALISTA (Freelancer) | 01/2016 - Atual</p>
                                 <p className="pl-4">Atuação como freelancer em projetos de desenvolvimento de games, produzindo conteúdo visual e assets 3D para jogos.</p>
                                 <p className="pl-4 mb-4">Principais atividades:</p>
                                 <ul className="mb-4 list-disc space-y-2 pl-10">
