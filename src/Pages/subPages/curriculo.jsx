@@ -76,8 +76,8 @@ const Curriculo = () => {
                         title="Formação Acadêmica:"
                         description={
                             <>
-                                <p><strong className="text-yellow">Graduado em Design Gráfico - </strong>Faculdade UNIP – Concluído 12/2011</p>
-                                <p><strong className="text-yellow">Ensino Médio Técnico em Eletrônica –</strong> Colégio S.A.A. – Concluído 12/1997</p>
+                                <p><strong className="text-yellow">Graduado em Design Gráfico - </strong>Faculdade UNIP – <span className="text-xs sm:text-sm">Concluído 12/2011</span></p>
+                                <p><strong className="text-yellow">Ensino Médio Técnico em Eletrônica –</strong> Colégio S.A.A. – <span className="text-xs sm:text-sm">Concluído 12/1997</span></p>
                             </>
                         }
                         isOpen={openAccordions.has(1)}
@@ -101,7 +101,7 @@ const Curriculo = () => {
                         description={
                             <>
                                 <p><strong className="text-yellow">MENTALPLUS®</strong></p>
-                                <p className="pl-4 text-gray">DESENVOLVEDOR FRONT-END (Freelancer) | 01/2022 - Atual</p>
+                                <p className="pl-4 text-gray">DESENVOLVEDOR FRONT-END (Freelancer) | <span className="text-xs sm:text-sm">01/2022 - Atual</span></p>
                                 <p className="pl-4">Desenvolvimento e manutenção de aplicações web utilizando React.js, JavaScript e Python.</p>
                                 <p className="pl-4 mb-4">Desenvolvimento de interfaces e funcionalidades para aplicações web.</p>
                                 <p className="pl-4 mb-4">Integração e manutenção de componentes e funcionalidades existentes.</p>
@@ -110,7 +110,7 @@ const Curriculo = () => {
                                 <br />
 
                                 <p><strong className="text-yellow">IZOTONIC STUDIOS</strong></p>
-                                <p className="pl-4 text-gray">3D GENERALISTA (Freelancer) | 01/2016 - Atual</p>
+                                <p className="pl-4 text-gray">3D GENERALISTA (Freelancer) | <span className="text-xs sm:text-sm">01/2016 - Atual</span></p>
                                 <p className="pl-4">Atuação como freelancer em projetos de desenvolvimento de games, produzindo conteúdo visual e assets 3D para jogos.</p>
                                 <p className="pl-4 mb-4">Principais atividades:</p>
                                 <ul className="mb-4 list-disc space-y-2 pl-10">
@@ -126,7 +126,7 @@ const Curriculo = () => {
                                 <br />
 
                                 <p><strong className="text-yellow">LUBRIN</strong></p>
-                                <p className="pl-4 text-gray">DESIGNER GRÁFICO | 04/2011 - 12/2014</p>
+                                <p className="pl-4 text-gray">DESIGNER GRÁFICO | <span className="text-xs sm:text-sm">04/2011 - 12/2014</span></p>
                                 <p className="pl-4">Atuação na criação de projetos visuais e conteúdos digitais para uma empresa da área de engenharia.</p>
                                 <p className="pl-4">Principais atividades:</p>
                                 <ul className="mb-4 list-disc space-y-2 pl-10">
@@ -149,7 +149,14 @@ const Curriculo = () => {
                     <Accordion
                         title="Participações:"
                         description={
-                            <p><strong className="text-yellow">Experiência em eventos e competições do setor:</strong> <br /> Big Festival, Campus Party, Game Jam (campeão em 2019) e mentor no Game Jam+.</p>
+                            <p><strong className="text-yellow">Experiência em eventos e competições do setor:</strong>
+                            <ul className="mb-4 list-disc space-y-2 pl-10">
+                                <li>Big Festival</li>
+                                <li>Campus Party</li>
+                                <li>Game Jam <span className="text-xs sm:text-sm">(campeão em 2019)</span></li>
+                                <li>Mentor no Game Jam+</li>
+                            </ul>
+                            </p>
                         }
                         isOpen={openAccordions.has(4)}
                         onToggle={() => toggleAccordion(4)}
